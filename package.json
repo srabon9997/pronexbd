@@ -1,8 +1,0 @@
-{
-  "name": "pronexbd",
-  "version": "1.0.0",
-  "private": true,
-  "description": "PRONEXBD - static site + Vercel serverless API",
-  "engines": { "node": ">=18" },
-  "dependencies": { "firebase-admin": "^12.6.0" }
-}
